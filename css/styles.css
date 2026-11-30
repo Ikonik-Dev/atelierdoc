@@ -1,0 +1,1470 @@
+/*
+ * styles.css — Mise en forme accessible de l'application.
+ *
+ * Repères :
+ *   - police sans empattement, 18 px de base, interligne 1,6 ;
+ *   - fond gris-vert clair (moins fatigant que le blanc pur), texte vert-noir ;
+ *   - contrastes vérifiés : au moins 4,5:1 pour le texte, 3:1 pour les contours ;
+ *   - focus clavier très visible ;
+ *   - zones cliquables d'au moins 44 × 44 px ;
+ *   - aucune animation ; rien ne dépasse à 320 px de large.
+ * Les couleurs ne portent jamais seules une information : il y a toujours un texte.
+ *
+ * Style commun aux ateliers PPNI (novembre 2026), repris de l'atelier IA. Chaque atelier a
+ * sa propre couleur principale et son surligneur, pour être reconnu d'un coup d'œil :
+ *   - atelier IA : indigo (#2a3ccc) et surligneur jaune ;
+ *   - Culture Web : bleu-vert pétrole (#00676f) et surligneur pêche ;
+ *   - Documentation et recherche (cet atelier) : bordeaux-prune (#7c1f4f) et surligneur vert d'eau.
+ * Seules les valeurs des variables de couleur changent d'un atelier à l'autre.
+ * Mise en page : fond clair ou sombre selon l'ordinateur, accent, surligneur,
+ * titres en Bricolage Grotesque, texte en IBM Plex Sans. Les deux polices sont
+ * hébergées dans assets/polices/ (licence SIL OFL), jamais chargées depuis un service tiers.
+ */
+
+/* ---------- Polices (fichiers locaux, règle 2.6) ---------- */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/polices/bricolage-grotesque-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../assets/polices/bricolage-grotesque-latin-800-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/polices/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/polices/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/polices/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+}
+
+/* ---------- Couleurs ---------- */
+:root {
+  --fond: #f6f0f3;
+  --fond-carte: #ffffff;
+  --texte: #2a1020;            /* prune très foncé : 15,6:1 sur le fond */
+  --texte-doux: #6a4b5b;       /* 6,7:1 sur le fond, 7,6:1 sur blanc */
+  --bordure: #8c6c7c;          /* contours des éléments cliquables : 4,1:1 sur le fond, 4,6:1 sur blanc */
+  --filet: #e6d6de;            /* filets décoratifs seulement (cadres, séparateurs) */
+  --principal: #7c1f4f;        /* bordeaux-prune : 8,6:1 sur le fond, 9,7:1 sur blanc */
+  --principal-fonce: #5a1238;
+  --principal-doux: #f3e1ea;
+  --surligneur: #a6e3d5;       /* vert d'eau : jamais seul, toujours sous un texte foncé (12,2:1) */
+  --juste: #17704a;            /* vert : 5,3:1 sur son fond vert clair */
+  --juste-fond: #e2f3ea;
+  --faux: #c2352c;             /* rouge : 4,6:1 sur son fond rose */
+  --faux-fond: #fbe7e5;
+  --neutre-fond: #f3e1ea;
+  --attention: #8a5510;        /* brun-orangé : 5,5:1 sur son fond */
+  --attention-fond: #fbf0dc;
+  --astuce-fond: #f1ebfa;
+  --astuce: #5a2d91;
+  --focus: #ffbf00;
+  --inactif-fond: #ece1e6;
+  --inactif-texte: #454d60;
+  --rayon: 0.6rem;
+  --police-texte: "IBM Plex Sans", Arial, Verdana, "Segoe UI", Helvetica, sans-serif;
+  --police-titres: "Bricolage Grotesque", "IBM Plex Sans", Arial, "Segoe UI", sans-serif;
+  --sur-principal: #ffffff;    /* texte posé sur le bleu principal */
+  --encre-surligneur: #2a1020; /* texte posé sur le surligneur jaune */
+}
+
+/* ---------- Thème sombre, si l'ordinateur est réglé en mode sombre ----------
+   Contrastes vérifiés : texte 15,8:1, texte secondaire 7:1, bleu-vert 10,3:1 sur le fond,
+   contours 3,7:1, textes colorés sur leurs fonds pâles entre 5,5:1 et 7,7:1. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fond: #170a11;
+    --fond-carte: #25111c;
+    --texte: #f4e7ed;
+    --texte-doux: #c3a5b4;
+    --bordure: #8d6b7c;
+    --filet: #3a2230;
+    --principal: #f08cbb;
+    --principal-fonce: #f7b5d3;
+    --principal-doux: #3d1a2c;
+    --surligneur: #86d6c4;
+    --encre-surligneur: #0a1a17;
+    --sur-principal: #170a11;
+    --juste: #4cc48c;
+    --juste-fond: #12291f;
+    --faux: #ff7066;
+    --faux-fond: #331a19;
+    --neutre-fond: #3d1a2c;
+    --attention: #e8ab4c;
+    --attention-fond: #30240f;
+    --astuce: #c4a7f5;
+    --astuce-fond: #2a2140;
+    --inactif-fond: #2e1a25;
+    --inactif-texte: #b6bfd0;
+  }
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 112.5%; /* 18 px si le navigateur est réglé sur 16 px ; suit les réglages du stagiaire */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding-inline: 1rem;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere; /* coupe aussi les très longs mots (codes d'erreur) dans les champs de formulaire */
+}
+
+main,
+.entete-interieur,
+.sauvegarde,
+.pied {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+main {
+  padding-block: 1rem 3rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.3;
+  margin-block: 1.5em 0.5em;
+}
+
+h1 { font-size: 1.75rem; margin-top: 0.5em; }
+h2 { font-size: 1.45rem; }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1.05rem; }
+
+p, li, dd, dt {
+  max-width: 70ch;
+}
+
+li + li {
+  margin-top: 0.4em;
+}
+
+a {
+  color: var(--principal);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--principal-fonce);
+  text-decoration-thickness: 0.2em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+strong {
+  font-weight: 700;
+}
+
+/* Focus clavier : toujours visible, sur fond clair comme sur fond foncé */
+:focus-visible {
+  outline: 3px solid var(--texte);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--focus);
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+[tabindex="-1"]:focus-visible {
+  outline: 3px dashed var(--principal);
+  outline-offset: 4px;
+  box-shadow: none;
+}
+
+/* Texte réservé aux lecteurs d'écran */
+.visuellement-cache {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Lien d'évitement ---------- */
+.lien-evitement {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--texte);
+  color: var(--fond);
+  font-weight: 700;
+}
+
+.lien-evitement:focus {
+  top: 0.5rem;
+}
+
+/* ---------- Message de secours au démarrage ---------- */
+/* Invisible pendant 3 secondes, puis visible si l'application n'a pas démarré. */
+.message-demarrage {
+  animation: apparition-secours 0s linear 3s both;
+}
+
+.message-demarrage.visible {
+  animation: none;
+  visibility: visible;
+}
+
+@keyframes apparition-secours {
+  from { visibility: hidden; }
+  to { visibility: visible; }
+}
+
+.detail-demarrage {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+/* ---------- En-tête et menu des séances ---------- */
+.entete {
+  margin-inline: -1rem;
+  padding-inline: 1rem;
+  background: var(--fond-carte);
+  border-bottom: 2px solid var(--bordure);
+}
+
+.nom-application {
+  margin: 0;
+  padding-block: 0.5rem 0.25rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.nom-application a {
+  color: var(--texte);
+}
+
+.sous-titre {
+  font-weight: 400;
+  color: var(--texte-doux);
+  margin-left: 0.5rem;
+}
+
+.menu-seances ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-seances li + li {
+  margin-top: 0;
+}
+
+.menu-seances a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.25rem 0.85rem;
+  border: 2px solid var(--principal);
+  border-radius: 0.4rem;
+  background: var(--fond-carte);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.menu-seances a:hover {
+  background: var(--neutre-fond);
+}
+
+/* Onglet de la séance en cours : couleur ET soulignement épais (pas la couleur seule) */
+.menu-seances a[aria-current="page"] {
+  background: var(--principal);
+  color: var(--sur-principal);
+  text-decoration: underline;
+  text-decoration-thickness: 0.15em;
+}
+
+.repere {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.repere-libelle {
+  color: var(--texte-doux);
+}
+
+/* Menu fixe en haut de l'écran seulement quand l'écran est assez grand.
+   Avec un fort zoom ou un petit écran, il reste à sa place pour ne pas masquer le contenu. */
+@media (min-width: 60em) and (min-height: 40em) {
+  .entete {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  html {
+    scroll-padding-top: 11rem; /* un élément qui reçoit le focus n'est pas caché sous le menu */
+  }
+}
+
+/* ---------- Zone de sauvegarde ---------- */
+.sauvegarde {
+  margin-block: 1rem 0;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--attention);
+  border-radius: 0.5rem;
+  background: var(--attention-fond);
+}
+
+.titre-sauvegarde {
+  margin: 0;
+  font-weight: 700;
+}
+
+.sauvegarde p {
+  margin-block: 0.25rem;
+}
+
+.statut-sauvegarde:empty {
+  display: none;
+}
+
+.statut-sauvegarde {
+  font-weight: 700;
+}
+
+.alerte {
+  font-weight: 700;
+  color: var(--faux);
+}
+
+/* ---------- Boutons ---------- */
+.zone-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 0.75rem;
+}
+
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--principal);
+  border-radius: 0.4rem;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton-principal {
+  background: var(--principal);
+  color: var(--sur-principal);
+}
+
+.bouton-principal:hover {
+  background: var(--principal-fonce);
+  color: var(--sur-principal);
+}
+
+.bouton-secondaire {
+  background: var(--fond-carte);
+  color: var(--principal);
+}
+
+.bouton-secondaire:hover {
+  background: var(--neutre-fond);
+  color: var(--principal-fonce);
+}
+
+/* Bouton inactif (aria-disabled) : reste atteignable au clavier, mais visiblement inactif */
+.bouton[aria-disabled="true"] {
+  background: var(--inactif-fond);
+  color: var(--inactif-texte);
+  border: 2px dashed var(--bordure);
+  cursor: not-allowed;
+}
+
+/* ---------- Accueil ---------- */
+.cartes-seances {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cartes-seances li + li {
+  margin-top: 0;
+}
+
+.carte-seance {
+  padding: 0.25rem 1rem 1rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.carte-seance h3 {
+  margin-top: 0.75rem;
+}
+
+/* ---------- Écrans de séance ---------- */
+.titre-seance {
+  font-size: 1.2rem;
+  color: var(--texte-doux);
+}
+
+.surtitre {
+  margin-bottom: 0;
+  color: var(--texte-doux);
+  font-weight: 700;
+}
+
+.surtitre + h2 {
+  margin-top: 0.25rem;
+}
+
+.fin-seance {
+  padding: 0.75rem 1rem;
+  border-left: 6px solid var(--juste);
+  background: var(--juste-fond);
+  font-weight: 700;
+}
+
+.navigation-ecrans {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 2rem 1rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--bordure);
+}
+
+.plan {
+  margin-block: 1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.plan summary {
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.plan-liste,
+.plan-exercices {
+  padding-left: 1.5rem;
+}
+
+.plan-liste a[aria-current="page"] {
+  font-weight: 700;
+}
+
+.plan-liste a {
+  display: inline-block;
+  padding-block: 0.3rem;
+}
+
+.statut-fait {
+  color: var(--juste);
+  font-weight: 700;
+}
+
+.statut-a-faire,
+.statut-ici {
+  color: var(--texte-doux);
+}
+
+/* ---------- Blocs de leçon ---------- */
+.definitions dt {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}
+
+.definitions dd {
+  margin-left: 1.25rem;
+}
+
+.encadre {
+  margin-block: 1.25rem;
+  padding: 0.5rem 1rem;
+  border-left: 6px solid var(--principal);
+  border-radius: 0.25rem;
+  background: var(--neutre-fond);
+}
+
+.encadre-attention {
+  border-left-color: var(--attention);
+  background: var(--attention-fond);
+}
+
+.encadre-astuce {
+  border-left-color: var(--astuce);
+  background: var(--astuce-fond);
+}
+
+.encadre p {
+  margin-block: 0.5rem;
+}
+
+.encadre-titre {
+  font-size: 1.05rem;
+}
+
+.icone {
+  display: inline-block;
+  min-width: 1.4em;
+  font-weight: 700;
+}
+
+.illustration {
+  margin: 1.5rem 0;
+  padding: 0.75rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.illustration img {
+  display: block;
+  margin-inline: auto;
+}
+
+.illustration figcaption {
+  margin-top: 0.5rem;
+  font-weight: 700;
+}
+
+.transcription {
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--bordure);
+}
+
+.transcription-titre {
+  margin-block: 0.25rem;
+  font-weight: 700;
+}
+
+.tableau-defilant {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 1.25rem;
+}
+
+table {
+  border-collapse: collapse;
+  min-width: 100%;
+  background: var(--fond-carte);
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--bordure);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--neutre-fond);
+}
+
+/* ---------- Exercices ---------- */
+.exercice {
+  margin-block: 1rem;
+}
+
+.qcm {
+  margin: 0;
+  padding: 0.75rem 1rem 1rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.question {
+  display: block;
+  padding: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+/* Une question longue passe à la ligne DANS le cadre, sans chevaucher sa bordure */
+.qcm > legend.question {
+  float: left;
+  width: 100%;
+  margin-bottom: 0.25rem;
+}
+
+.consigne {
+  clear: both;
+  margin-block: 0.5rem 0.75rem;
+  color: var(--texte-doux);
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-block: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--bordure);
+  border-radius: 0.4rem;
+}
+
+.option:hover {
+  background: var(--neutre-fond);
+}
+
+.option input {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--principal);
+}
+
+.option label {
+  flex: 1;
+  cursor: pointer;
+}
+
+/* Réponse cochée : cadre épais (pas seulement la couleur de la case) */
+.option:has(input:checked) {
+  border: 3px solid var(--principal);
+  padding: calc(0.5rem - 2px) calc(0.75rem - 2px);
+}
+
+.option input:disabled + label {
+  cursor: default;
+  color: var(--texte);
+}
+
+.texte-libre {
+  padding: 0.75rem 1rem 1rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.texte-libre input,
+.texte-libre textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.3rem;
+  font: inherit;
+  color: var(--texte);
+  background: var(--fond-carte);
+}
+
+.texte-libre input:disabled,
+.texte-libre textarea:disabled {
+  background: var(--inactif-fond);
+  color: var(--texte);
+}
+
+.zone-actions {
+  margin-top: 1rem;
+}
+
+.message-etat {
+  margin-block: 0.5rem;
+  font-weight: 700;
+}
+
+.avertissement-definitif {
+  margin-block: 0.25rem;
+  color: var(--attention);
+}
+
+/* ---------- Correction ---------- */
+.correction {
+  margin-block: 1.5rem;
+  padding: 0.25rem 1rem 1rem;
+  border: 2px solid var(--principal);
+  border-left-width: 8px;
+  border-radius: 0.5rem;
+  background: var(--neutre-fond);
+}
+
+.correction-juste {
+  border-color: var(--juste);
+  background: var(--juste-fond);
+}
+
+.correction-faux {
+  border-color: var(--faux);
+  background: var(--faux-fond);
+}
+
+.correction h3 {
+  margin-top: 0.75rem;
+}
+
+.resultat {
+  font-size: 1.2rem;
+}
+
+.resultat-juste .icone { color: var(--juste); }
+.resultat-faux .icone { color: var(--faux); }
+.resultat-neutre .icone { color: var(--principal); }
+
+.detail-correction {
+  padding-left: 0;
+  list-style: none;
+}
+
+.detail-correction li {
+  padding: 0.4rem 0.6rem;
+  background: var(--fond-carte);
+  border-radius: 0.3rem;
+}
+
+.detail-correction .libelle {
+  font-weight: 700;
+}
+
+.ligne-juste .icone { color: var(--juste); }
+.ligne-faux .icone { color: var(--faux); }
+.ligne-neutre .icone { color: var(--principal); }
+
+/* ---------- Erreurs de contenu ---------- */
+.erreurs-contenu li {
+  padding: 0.5rem 0.75rem;
+  border-left: 5px solid var(--faux);
+  background: var(--faux-fond);
+}
+
+/* ---------- Fenêtre de confirmation ---------- */
+.dialogue {
+  width: min(40rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1rem 1.25rem;
+  border: 3px solid var(--texte);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+  color: var(--texte);
+}
+
+.dialogue::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.dialogue h2 {
+  margin-top: 0.25rem;
+}
+
+/* ---------- Pied de page ---------- */
+.pied {
+  padding-block: 1rem 2rem;
+  border-top: 2px solid var(--bordure);
+  color: var(--texte-doux);
+  font-size: 0.95rem;
+}
+
+/* ---------- Mouvement réduit ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- Mode contraste élevé de Windows ---------- */
+@media (forced-colors: active) {
+  .bouton[aria-disabled="true"] {
+    border-style: dashed;
+    color: GrayText;
+  }
+}
+
+/* ---------- Impression (par exemple la fiche « Mes besoins ») ---------- */
+@media print {
+  .entete,
+  .sauvegarde,
+  .navigation-ecrans,
+  .plan,
+  .zone-actions,
+  .lien-evitement,
+  .pied {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .illustration {
+    break-inside: avoid;
+  }
+}
+
+/* ---------- Atelier IA : case « Pourquoi ? » sous un QCM ---------- */
+.justification {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem 1rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.libelle-justification {
+  display: block;
+  font-weight: 700;
+}
+
+.justification textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border: 2px solid var(--bordure);
+  border-radius: 0.3rem;
+  font: inherit;
+  color: var(--texte);
+  background: var(--fond-carte);
+}
+
+.justification textarea:disabled {
+  background: var(--inactif-fond);
+  color: var(--texte);
+}
+
+/* ---------- Atelier IA : étapes au choix et étapes fermées ---------- */
+.statut-au-choix,
+.statut-verrou {
+  color: var(--texte-doux);
+  font-style: normal;
+}
+
+.verrou .liste-verrou {
+  margin-block: 0.5rem;
+}
+
+.verrou .liste-verrou a {
+  display: inline-block;
+  padding-block: 0.3rem;
+}
+
+/* ---------- Bloc « telechargement » : lien présenté comme un bouton ---------- */
+.telechargement {
+  margin-block: 0.75rem;
+}
+
+.telechargement .bouton {
+  gap: 0.4rem;
+  text-align: left;
+}
+
+/* ---------- Rappel d'étape : document gardé sous les yeux pendant les exercices (D-018) ---------- */
+.rappel {
+  margin-block: 1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--principal);
+  border-radius: 0.5rem;
+  background: var(--neutre-fond);
+}
+
+.rappel summary {
+  padding-block: 0.6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==================================================================
+ * Style « maquette » (novembre 2026), repris de la page « Atelier IA /
+ * douter, vérifier, utiliser » :
+ *   - en-tête blanc sur une ligne : nom de l'atelier, barre oblique bleue, repère en pastille ;
+ *   - sur grand écran, le menu des séances devient une colonne « programme » à gauche ;
+ *   - police à chasse fixe pour les repères et les étiquettes ;
+ *   - cadres blancs à filet fin, coins arrondis, tableaux sans quadrillage.
+ * Placé à la fin pour remplacer l'habillage des blocs ci-dessus,
+ * sans toucher à leur rôle ni à leurs règles d'accessibilité.
+ * ================================================================== */
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/polices/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/polices/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+}
+
+:root {
+  --police-chiffres: "IBM Plex Mono", Consolas, "Courier New", monospace;
+  --largeur-page: 74rem;
+  --largeur-programme: 15rem;
+}
+
+/* ---------- Titres ---------- */
+h1, h2, h3, h4,
+.nom-application,
+.question,
+.resultat,
+.encadre-titre {
+  font-family: var(--police-titres);
+  text-wrap: balance;
+}
+
+h1, h2 { line-height: 1.15; }
+h2 { font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-weight: 700; }
+
+/* Grand titre des pages d'accueil et de présentation, surligné en jaune */
+main h1:not(.titre-seance) {
+  display: inline;
+  font-size: clamp(1.9rem, 4.5vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  padding-inline: 0.15em;
+  color: var(--encre-surligneur);
+  background: linear-gradient(transparent 12%, var(--surligneur) 12%, var(--surligneur) 88%, transparent 88%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+main h1:not(.titre-seance) + * {
+  margin-top: 1.25rem;
+}
+
+/* Sur les écrans d'étape et d'exercice : le nom de la séance, discret */
+.titre-seance {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--texte-doux);
+}
+
+/* « Étape 3 : … » : étiquette bleue. Pas de chasse fixe : ces titres sont des phrases longues (FALC). */
+.surtitre {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--principal);
+}
+
+/* « Exercice 8 sur 29 » et titres d'étape : gros titre */
+.surtitre + h2 {
+  font-size: clamp(1.5rem, 3vw, 1.95rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+/* ---------- En-tête : une ligne blanche, filet fin ---------- */
+.entete {
+  border-bottom: 1px solid var(--filet);
+}
+
+.entete-interieur {
+  max-width: var(--largeur-page);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-block: 0.6rem;
+}
+
+.nom-application {
+  padding: 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.nom-application a {
+  text-decoration-color: var(--filet);
+}
+
+.nom-application a:hover {
+  text-decoration-color: var(--principal);
+}
+
+/* La barre oblique bleue de la maquette, entre le nom et le sous-titre (décorative) */
+.sous-titre::before {
+  content: "/" / "";
+  margin-right: 0.5rem;
+  color: var(--principal);
+  font-weight: 800;
+}
+
+.sous-titre {
+  font-family: var(--police-titres);
+  font-weight: 700;
+  color: var(--texte-doux);
+}
+
+/* Repère « Vous êtes ici » : pastille bleue à chasse fixe */
+.repere {
+  margin: 0;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  background: var(--principal-doux);
+  color: var(--principal);
+  font-family: var(--police-chiffres);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.repere-libelle {
+  color: var(--principal);
+}
+
+.repere strong {
+  font-weight: 500;
+}
+
+/* Le menu prend toute la largeur sous la ligne du nom (petit écran) */
+.menu-seances {
+  order: 3;
+  flex-basis: 100%;
+}
+
+.menu-seances ul {
+  gap: 0.3rem;
+}
+
+.menu-seances a {
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  padding-inline: 0.9rem;
+  color: var(--texte);
+  font-weight: 600;
+}
+
+.menu-seances a:hover {
+  border-color: var(--principal);
+  background: var(--fond-carte);
+}
+
+.menu-seances a[aria-current="page"] {
+  border-color: var(--principal);
+  background: var(--principal);
+  color: var(--sur-principal);
+}
+
+/* ---------- Zone de sauvegarde : comme les retours « à surveiller » de la maquette ---------- */
+/* Elle reste visible en permanence (règle 2.4) : fond pâle, trait brun à gauche. */
+.sauvegarde {
+  margin-top: 1.25rem;
+  padding: 0.75rem 1.15rem;
+  border: 0;
+  border-left: 4px solid var(--attention);
+  border-radius: 0.5rem;
+  background: var(--attention-fond);
+}
+
+.titre-sauvegarde {
+  font-family: var(--police-titres);
+  color: var(--attention);
+}
+
+/* ---------- Grand écran : colonne « programme » à gauche ---------- */
+@media (min-width: 70em) and (min-height: 40em) {
+  /* La colonne de lecture commence à droite du programme, dans une page de 74rem centrée */
+  .sauvegarde,
+  main,
+  .pied {
+    max-width: none;
+    margin-left: calc(max(0px, (100% - var(--largeur-page)) / 2) + var(--largeur-programme) + 2.5rem);
+    margin-right: max(0px, (100% - var(--largeur-page)) / 2);
+  }
+
+  .sauvegarde {
+    margin-top: 1.75rem;
+  }
+
+  .entete-interieur {
+    position: relative;
+  }
+
+  /* Le menu se place sous l'en-tête, dans la colonne de gauche.
+     L'en-tête reste en haut de l'écran : le menu reste donc visible en faisant défiler. */
+  .menu-seances {
+    position: absolute;
+    top: calc(100% + 1.75rem);
+    left: 0;
+    width: var(--largeur-programme);
+    max-height: calc(100vh - 9rem);
+    overflow-y: auto;
+  }
+
+  .menu-seances ul {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 2px;
+    margin: 0;
+    border-left: 2px solid var(--filet);
+  }
+
+  .menu-seances li {
+    margin-left: -2px;
+  }
+
+  .menu-seances a {
+    display: flex;
+    width: 100%;
+    min-height: 2.6rem;
+    padding: 0.4rem 0.75rem 0.4rem 1rem;
+    border: 0;
+    border-left: 3px solid transparent;
+    border-radius: 0 0.5rem 0.5rem 0;
+    background: transparent;
+    color: var(--texte);
+    font-weight: 400;
+    text-decoration: none;
+  }
+
+  .menu-seances a:hover {
+    background: var(--fond-carte);
+    text-decoration: underline;
+  }
+
+  /* Séance en cours : trait bleu à gauche, fond blanc ET texte en gras (pas la couleur seule) */
+  .menu-seances a[aria-current="page"] {
+    border-left-color: var(--principal);
+    background: var(--fond-carte);
+    color: var(--texte);
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
+
+/* ---------- Cadres ---------- */
+.carte-seance,
+.plan,
+.illustration,
+.qcm,
+.texte-libre,
+.justification,
+.dialogue {
+  border: 1px solid var(--filet);
+  border-radius: var(--rayon);
+  background: var(--fond-carte);
+}
+
+.qcm,
+.texte-libre,
+.justification {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.carte-seance {
+  padding: 0.25rem 1.25rem 1.25rem;
+}
+
+.carte-seance h3 {
+  font-size: 1.2rem;
+}
+
+.cartes-seances {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+}
+
+/* Les cases à cocher : cadre visible (3:1), car on clique dedans */
+.option {
+  border: 1px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond-carte);
+}
+
+.option:hover {
+  border-color: var(--principal);
+  background: var(--fond-carte);
+}
+
+.option:has(input:checked) {
+  border-color: var(--principal);
+  background: var(--principal-doux);
+}
+
+.texte-libre input,
+.texte-libre textarea,
+.justification textarea {
+  border: 1px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond);
+}
+
+.texte-libre input:focus,
+.texte-libre textarea:focus,
+.justification textarea:focus {
+  border-color: var(--principal);
+  background: var(--fond-carte);
+}
+
+.consigne {
+  color: var(--texte-doux);
+  font-size: 0.95rem;
+}
+
+/* ---------- Boutons : comme la maquette ---------- */
+.bouton {
+  border-width: 1px;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+.bouton-principal {
+  border-color: var(--principal);
+}
+
+.bouton-principal:hover {
+  border-color: var(--principal-fonce);
+  background: var(--principal-fonce);
+}
+
+.bouton-secondaire {
+  border-color: var(--bordure);
+  color: var(--texte);
+}
+
+.bouton-secondaire:hover {
+  border-color: var(--principal);
+  background: var(--fond-carte);
+  color: var(--principal);
+}
+
+.bouton[aria-disabled="true"] {
+  border: 1px dashed var(--bordure);
+}
+
+/* ---------- Encadrés ---------- */
+/* « info » = la consigne de la maquette : pointillés bleus, fond bleu pâle, titre bleu */
+.encadre {
+  padding: 0.85rem 1.15rem;
+  border: 1px dashed var(--principal);
+  border-radius: var(--rayon);
+  background: var(--principal-doux);
+}
+
+.encadre-titre {
+  font-size: 1.05rem;
+  color: var(--principal);
+}
+
+/* « attention » et « astuce » = les retours colorés de la maquette : fond pâle, trait à gauche */
+.encadre-attention {
+  border: 0;
+  border-left: 4px solid var(--attention);
+  border-radius: 0.5rem;
+  background: var(--attention-fond);
+}
+
+.encadre-attention .encadre-titre {
+  color: var(--attention);
+}
+
+.encadre-astuce {
+  border: 0;
+  border-left: 4px solid var(--astuce);
+  border-radius: 0.5rem;
+  background: var(--astuce-fond);
+}
+
+.encadre-astuce .encadre-titre {
+  color: var(--astuce);
+}
+
+/* ---------- Tableaux : sans quadrillage, un filet par ligne ---------- */
+.tableau-defilant {
+  border: 1px solid var(--filet);
+  border-radius: var(--rayon);
+  background: var(--fond-carte);
+}
+
+table {
+  min-width: 100%;
+  background: transparent;
+  font-variant-numeric: tabular-nums;
+}
+
+caption {
+  padding: 0.75rem 1rem 0.25rem;
+  font-family: var(--police-titres);
+}
+
+th,
+td {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--filet);
+}
+
+tr:last-child > th,
+tr:last-child > td {
+  border-bottom: 0;
+}
+
+thead th {
+  background: transparent;
+  border-bottom: 2px solid var(--bordure);
+  color: var(--texte-doux);
+  font-family: var(--police-chiffres);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+tbody th {
+  font-weight: 600;
+}
+
+/* ---------- Rappel d'étape (D-018) ---------- */
+.rappel {
+  padding: 0.25rem 1.15rem 0.5rem;
+  border: 1px dashed var(--principal);
+  border-radius: var(--rayon);
+  background: var(--principal-doux);
+}
+
+.rappel summary {
+  color: var(--principal);
+  font-family: var(--police-titres);
+}
+
+/* ---------- Correction : retour à trait gauche, comme la maquette ---------- */
+.correction {
+  border: 0;
+  border-left: 4px solid var(--principal);
+  border-radius: 0.5rem;
+  background: var(--principal-doux);
+}
+
+.correction-juste {
+  border-left-color: var(--juste);
+  background: var(--juste-fond);
+}
+
+.correction-faux {
+  border-left-color: var(--faux);
+  background: var(--faux-fond);
+}
+
+.detail-correction li {
+  border-radius: 0.4rem;
+}
+
+.fin-seance {
+  border-left-width: 4px;
+  border-radius: 0.5rem;
+}
+
+/* ---------- Navigation, plan, pied ---------- */
+.navigation-ecrans {
+  border-top: 1px solid var(--filet);
+}
+
+.navigation-ecrans .bouton-principal::after {
+  content: none;
+}
+
+.plan summary {
+  font-family: var(--police-titres);
+}
+
+.pied {
+  border-top: 1px solid var(--filet);
+  font-size: 0.85rem;
+}
+
+/* ---------- Impression et contraste élevé ---------- */
+@media print {
+  main h1:not(.titre-seance) {
+    background: none;
+  }
+
+  .sauvegarde,
+  main,
+  .pied {
+    margin-inline: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  main h1:not(.titre-seance) {
+    background: none;
+  }
+
+  .repere {
+    border: 1px solid CanvasText;
+  }
+}
