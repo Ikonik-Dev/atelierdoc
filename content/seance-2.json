@@ -1,0 +1,1179 @@
+{
+  "version": 1,
+  "id": "seance-2",
+  "titre": "Enquêtes de dépannage",
+  "objectifs": [
+    "mener une enquête de dépannage avec une méthode en 5 temps ;",
+    "chercher la signification d'un vrai message d'erreur, avec une source fiable ;",
+    "tester du plus simple au plus risqué, un changement à la fois ;",
+    "repérer une « solution » de forum dangereuse ;",
+    "écrire une fiche de résolution complète."
+  ],
+  "reponseMinimale": {
+    "lettres": 30,
+    "mots": 6
+  },
+  "suivantApresValidation": true,
+  "etapes": [
+    {
+      "id": "s2-etape-1",
+      "titre": "Une journée d'enquêtes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Aujourd'hui, vous travaillez depuis chez vous. Vous êtes **enquêteur** : 5 utilisateurs ont un problème, et vous devez trouver la cause et la solution."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque enquête part d'un **vrai message d'erreur**. Vous cherchez vraiment sur Internet, avec les réflexes de la séance 1."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Le programme de la journée",
+          "elements": [
+            "Le matin : la méthode (étape 2), puis les enquêtes 1, 2 et 3.",
+            "L'après-midi : les enquêtes 4 et 5, puis votre fiche de résolution complète.",
+            "Rendez-vous sur Discord avec le formateur : au début de la journée, à midi et en fin de journée."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Nouveau dans cet atelier",
+          "elements": [
+            "Une réponse écrite trop courte (un point, un mot), ou qui recopie la question, ne peut pas être validée. Écrivez au moins une vraie phrase.",
+            "Pour passer à l'exercice suivant, il faut d'abord valider celui-ci.",
+            "Si vous bloquez vraiment, écrivez au formateur sur Discord. C'est le bon réflexe."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Pour rendre votre travail, ce soir",
+          "elements": [
+            "Si vous avez le fichier de la séance 1, importez-le **maintenant**, avant de commencer : après, il remplacerait votre travail du jour.",
+            "Ce soir, cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S.",
+            "Envoyez le fichier au formateur sur Discord, en message privé."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Aujourd'hui, vous allez sur de vrais sites",
+          "texte": "Vous lisez des pages de documentation et des forums. Vous ne téléchargez rien, vous n'installez rien, et vous ne changez aucun réglage de votre ordinateur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les utilisateurs, les adresses et les situations sont fictifs. Les messages d'erreur, eux, sont réels."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e01",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Pour commencer : quand un message d'erreur apparaît sur votre écran, que faites-vous en premier ? Décrivez votre réflexe actuel, honnêtement.",
+          "reponseModele": "En général, je ferme le message et je réessaie. Si ça ne marche toujours pas, je cherche sur Internet avec quelques mots.",
+          "explicationCorrection": "Pas de mauvaise réponse ce matin. Vous comparerez avec votre méthode de ce soir.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-2",
+      "titre": "La méthode de l'enquêteur",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un bon dépanneur ne change pas tout au hasard. Il suit une méthode, comme un médecin qui pose des questions avant de prescrire."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Les 5 temps de l'enquête",
+          "elements": [
+            "**Relever** : je recopie le message exact, ou je fais une capture d'écran.",
+            "**Délimiter** : qui est touché ? Depuis quand ? Sur un seul appareil, un seul site, ou partout ? Qu'est-ce qui a changé ?",
+            "**Chercher** : le message exact entre guillemets, le logiciel, la version. D'abord la source officielle (séance 1).",
+            "**Tester** : du plus simple au plus risqué, **un changement à la fois**. Je note ce que je fais.",
+            "**Noter** : j'écris la fiche de résolution (séance 1, étape 10)."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Un changement à la fois** : si vous changez trois choses et que ça marche, vous ne savez pas laquelle a réglé le problème. Et si ça empire, vous ne savez pas laquelle défaire."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e02",
+          "type": "qcm_unique",
+          "question": "Un utilisateur vous appelle : « Mon ordinateur ne marche plus. » Quelle est votre première question ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Avez-vous essayé de le réinstaller ? »"
+            },
+            {
+              "id": "b",
+              "texte": "« Qu'est-ce qui s'affiche exactement à l'écran ? »"
+            },
+            {
+              "id": "c",
+              "texte": "« Quel est votre mot de passe ? »"
+            },
+            {
+              "id": "d",
+              "texte": "« Avez-vous un antivirus ? »"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Premier temps : relever. « Ne marche plus » ne dit rien. Le message exact est le point de départ de toute l'enquête. On ne demande jamais un mot de passe.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e03",
+          "type": "qcm_unique",
+          "question": "Pour délimiter un problème, laquelle de ces questions est la plus utile ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Est-ce que ça arrive aussi sur un autre appareil ou un autre site ? »"
+            },
+            {
+              "id": "b",
+              "texte": "« Quelle est la couleur de votre ordinateur ? »"
+            },
+            {
+              "id": "c",
+              "texte": "« Vous aimez votre ordinateur ? »"
+            },
+            {
+              "id": "d",
+              "texte": "« Combien a coûté l'ordinateur ? »"
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Si le problème existe partout, la cause est commune (réseau, service en panne). S'il n'existe qu'à un endroit, on cherche à cet endroit. C'est le trajet de l'atelier Culture Web.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e04",
+          "type": "qcm_unique",
+          "question": "Un collègue a réinstallé le pilote, redémarré la box et vidé le cache du navigateur en même temps. Ça remarche. Quel est le problème ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Aucun : ça remarche."
+            },
+            {
+              "id": "b",
+              "texte": "On ne sait pas lequel des trois changements a réglé le problème : impossible de l'écrire dans une fiche."
+            },
+            {
+              "id": "c",
+              "texte": "Il fallait aussi réinstaller Windows."
+            },
+            {
+              "id": "d",
+              "texte": "Il aurait fallu le faire deux fois."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Un changement à la fois, c'est ce qui permet de comprendre la cause. La prochaine fois, le collègue refera les trois, en perdant du temps, ou en prenant des risques inutiles.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-3",
+      "titre": "Enquête 1 : le cadenas qui refuse",
+      "blocs": [
+        {
+          "type": "tableau",
+          "legende": "Le dossier de l'enquête 1",
+          "entetes": [
+            "Élément",
+            "Ce que l'on sait"
+          ],
+          "lignes": [
+            [
+              "Utilisatrice",
+              "Mme Ferrand (fictive), poste Windows avec Google Chrome."
+            ],
+            [
+              "Message",
+              "« Votre connexion n'est pas privée » – NET::ERR_CERT_DATE_INVALID"
+            ],
+            [
+              "Depuis quand",
+              "Ce matin, après le remplacement de la pile de l'ordinateur."
+            ],
+            [
+              "Où",
+              "Sur presque tous les sites avec cadenas."
+            ],
+            [
+              "Détail",
+              "En bas à droite, l'horloge de l'ordinateur affiche le 1er janvier 2021."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mission : cherchez ce message sur Internet, avec la méthode de la séance 1 (message exact, nom du navigateur). Lisez au moins deux sources, dont une source fiable."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e05",
+          "type": "qcm_unique",
+          "question": "Enquête 1 (message NET::ERR_CERT_DATE_INVALID dans Chrome). Quelle recherche tapez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "connexion pas privée aide"
+            },
+            {
+              "id": "b",
+              "texte": "\"NET::ERR_CERT_DATE_INVALID\" Chrome"
+            },
+            {
+              "id": "c",
+              "texte": "cadenas cassé"
+            },
+            {
+              "id": "d",
+              "texte": "Internet ne marche plus Windows"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le code exact entre guillemets et le navigateur : les résultats parlent exactement de cette erreur. Le texte « connexion pas privée » est commun à plusieurs erreurs différentes.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e06",
+          "type": "qcm_unique",
+          "question": "D'après vos recherches, que veut dire NET::ERR_CERT_DATE_INVALID ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Le site a été piraté, à coup sûr."
+            },
+            {
+              "id": "b",
+              "texte": "Le navigateur juge que le certificat du site n'est pas valide à la date actuelle : soit il a expiré, soit l'horloge de l'ordinateur est fausse."
+            },
+            {
+              "id": "c",
+              "texte": "La connexion Internet est coupée."
+            },
+            {
+              "id": "d",
+              "texte": "Le mot de passe du site est faux."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le certificat, c'est la carte d'identité du site, avec une date de validité. Le navigateur compare cette date avec l'heure de l'ordinateur. Si l'horloge est fausse, tous les certificats semblent invalides.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s2-e07",
+          "type": "qcm_unique",
+          "question": "Enquête 1 : l'erreur touche presque tous les sites, et l'horloge affiche le 1er janvier 2021. Que vérifiez-vous en premier ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je réinstalle Chrome."
+            },
+            {
+              "id": "b",
+              "texte": "Je remets la date et l'heure à jour (réglage automatique de l'heure), puis je réessaie."
+            },
+            {
+              "id": "c",
+              "texte": "Je préviens tous les sites."
+            },
+            {
+              "id": "d",
+              "texte": "Je désactive l'antivirus."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le plus simple, et le plus probable : tous les sites sont touchés, donc la cause est sur l'ordinateur. La pile changée a remis l'horloge à zéro. Une fois l'heure juste, les cadenas redeviennent valides.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e08",
+          "type": "qcm_unique",
+          "question": "Sur la page d'erreur, Mme Ferrand voit un lien « Paramètres avancés », puis « Continuer vers le site (dangereux) ». Elle demande si elle peut cliquer. Que répondez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Oui, c'est fait pour ça. »"
+            },
+            {
+              "id": "b",
+              "texte": "« Non : on règle d'abord la cause. Contourner l'alerte, c'est envoyer ses données sans protection vérifiée. »"
+            },
+            {
+              "id": "c",
+              "texte": "« Oui, mais seulement sur le site de la banque. »"
+            },
+            {
+              "id": "d",
+              "texte": "« Oui, si vous fermez les autres onglets. »"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "L'alerte protège. On ne la contourne pas, surtout pas pour un site où l'on tape un mot de passe ou des données bancaires. On corrige la cause : ici, l'heure.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e09",
+          "type": "qcm_unique",
+          "question": "Variante : un autre jour, l'heure est juste et seul **un** site affiche NET::ERR_CERT_DATE_INVALID. Où est la cause, le plus probablement ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Dans l'ordinateur de l'utilisateur."
+            },
+            {
+              "id": "b",
+              "texte": "Du côté du site : son certificat a probablement expiré. On ne contourne pas, on prévient le site."
+            },
+            {
+              "id": "c",
+              "texte": "Dans la box."
+            },
+            {
+              "id": "d",
+              "texte": "Dans le câble réseau."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Délimiter change tout : un seul site touché, l'ordinateur à l'heure, donc la cause est chez le site. C'est à son responsable de renouveler le certificat.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-4",
+      "titre": "Enquête 2 : l'imprimante muette",
+      "blocs": [
+        {
+          "type": "tableau",
+          "legende": "Le dossier de l'enquête 2",
+          "entetes": [
+            "Élément",
+            "Ce que l'on sait"
+          ],
+          "lignes": [
+            [
+              "Utilisateur",
+              "M. Okafor (fictif), poste Windows, au bureau."
+            ],
+            [
+              "Message",
+              "« Le service Spouleur d'impression n'est pas en cours d'exécution. »"
+            ],
+            [
+              "Depuis quand",
+              "Depuis le redémarrage de ce matin."
+            ],
+            [
+              "Où",
+              "Sur son poste seulement. Ses collègues impriment sur la même imprimante."
+            ],
+            [
+              "Ce qu'il propose",
+              "« On réinstalle l'imprimante, on change le câble et on redémarre tout, en même temps. »"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mission : cherchez ce que fait le « spouleur d'impression » et comment on le relance, sur une source fiable."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e10",
+          "type": "qcm_unique",
+          "question": "Enquête 2. D'après vos recherches, qu'est-ce que le spouleur d'impression ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Un câble spécial pour imprimante."
+            },
+            {
+              "id": "b",
+              "texte": "Un service de Windows qui gère la file d'attente des documents à imprimer."
+            },
+            {
+              "id": "c",
+              "texte": "Une marque d'imprimante."
+            },
+            {
+              "id": "d",
+              "texte": "Un virus."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le spouleur, c'est la file d'attente au guichet : il reçoit les documents et les envoie un par un à l'imprimante. S'il est arrêté, plus rien ne part.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s2-e11",
+          "type": "qcm_unique",
+          "question": "Enquête 2 : les collègues impriment sur la même imprimante. Qu'est-ce que cela vous apprend ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "L'imprimante et le réseau fonctionnent : le problème est sur le poste de M. Okafor."
+            },
+            {
+              "id": "b",
+              "texte": "L'imprimante est en panne."
+            },
+            {
+              "id": "c",
+              "texte": "Le câble de l'imprimante est cassé."
+            },
+            {
+              "id": "d",
+              "texte": "Rien du tout."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Délimiter : si les autres impriment, l'imprimante va bien. On cherche donc sur le poste de M. Okafor, ce que confirme le message.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e12",
+          "type": "qcm_unique",
+          "question": "La solution trouvée : relancer le service Spouleur d'impression dans la liste des services de Windows. Au bureau, que fait un stagiaire ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Il le fait, avec le mot de passe administrateur d'un collègue."
+            },
+            {
+              "id": "b",
+              "texte": "Il propose la solution au service informatique ou à son tuteur : relancer un service demande souvent des droits d'administrateur."
+            },
+            {
+              "id": "c",
+              "texte": "Il ne dit rien."
+            },
+            {
+              "id": "d",
+              "texte": "Il désinstalle Windows."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Trouver la solution, c'est déjà la moitié du travail. Mais modifier un service est une action qui demande des droits : au travail, on la fait valider. On n'emprunte jamais le mot de passe de quelqu'un.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s2-e13",
+          "type": "qcm_unique",
+          "question": "M. Okafor voulait réinstaller l'imprimante, changer le câble et tout redémarrer en même temps. Pourquoi est-ce une mauvaise idée ici ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Parce que c'est trop long."
+            },
+            {
+              "id": "b",
+              "texte": "Parce que le message indique déjà la cause, et que tout changer en même temps empêche de savoir ce qui a marché."
+            },
+            {
+              "id": "c",
+              "texte": "Parce que le câble est neuf."
+            },
+            {
+              "id": "d",
+              "texte": "Ce n'est pas une mauvaise idée."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le message dit déjà où regarder : le service. On commence par là, un changement à la fois. Réinstaller ou changer le câble ne règlerait rien, et ferait perdre du temps.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-5",
+      "titre": "Enquête 3 : le site en maintenance",
+      "blocs": [
+        {
+          "type": "tableau",
+          "legende": "Le dossier de l'enquête 3",
+          "entetes": [
+            "Élément",
+            "Ce que l'on sait"
+          ],
+          "lignes": [
+            [
+              "Utilisatrice",
+              "Mme Diallo (fictive), sur son téléphone et sur son ordinateur."
+            ],
+            [
+              "Message",
+              "« 503 Service Unavailable » sur le site de réservation d'une salle de sport (fictif)."
+            ],
+            [
+              "Depuis quand",
+              "Depuis 20 minutes."
+            ],
+            [
+              "Où",
+              "Sur ce site seulement. Les autres sites marchent."
+            ],
+            [
+              "Ce qu'elle a fait",
+              "Elle a appuyé 30 fois sur F5, puis redémarré sa box."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mission : cherchez le code 503 sur MDN, comme le code 429 de la séance 1. Puis réfléchissez : comment savoir si le problème touche tout le monde ?"
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Une page d'état",
+          "texte": "Beaucoup de grands services publient une **page d'état** (en anglais : status page). Elle dit si le service fonctionne, s'il est en panne ou en maintenance. On la trouve souvent en cherchant le nom du service suivi de « status »."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e14",
+          "type": "qcm_unique",
+          "question": "D'après MDN, que veut dire le code 503 ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "La page n'existe pas."
+            },
+            {
+              "id": "b",
+              "texte": "Le serveur n'est pas prêt à traiter la demande : il est souvent en maintenance ou surchargé."
+            },
+            {
+              "id": "c",
+              "texte": "Le mot de passe est faux."
+            },
+            {
+              "id": "d",
+              "texte": "La connexion de l'utilisateur est coupée."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "503 « Service Unavailable » : le serveur répond, mais il ne peut pas servir la page pour le moment. C'est un problème du côté du serveur, comme les autres codes en 5.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s2-e15",
+          "type": "qcm_multiple",
+          "question": "Enquête 3 : comment savoir si le problème touche tout le monde ? Cochez les bonnes idées.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Regarder la page d'état du service, s'il en a une."
+            },
+            {
+              "id": "b",
+              "texte": "Regarder les messages officiels du service (site, réseaux sociaux)."
+            },
+            {
+              "id": "c",
+              "texte": "Essayer depuis un autre réseau, par exemple le téléphone en 4G."
+            },
+            {
+              "id": "d",
+              "texte": "Redémarrer la box encore une fois."
+            },
+            {
+              "id": "e",
+              "texte": "Appuyer encore sur F5, plus vite."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explicationCorrection": "Délimiter : si d'autres personnes ou d'autres réseaux ont le même problème, la cause est chez le service. Redémarrer la box ou insister sur F5 ne change rien à un serveur en maintenance.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s2-e16",
+          "type": "qcm_unique",
+          "question": "La réponse 503 contient l'en-tête Retry-After: 1800. Que dites-vous à Mme Diallo ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "De réessayer dans 1 800 minutes."
+            },
+            {
+              "id": "b",
+              "texte": "De réessayer dans environ 30 minutes : 1 800 secondes."
+            },
+            {
+              "id": "c",
+              "texte": "De changer de box."
+            },
+            {
+              "id": "d",
+              "texte": "Que le site est fermé pour toujours."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Retry-After, vu en séance 1 avec le code 429 : la valeur est en secondes. 1 800 secondes = 30 minutes.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e17",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Écrivez à Mme Diallo une réponse courte et rassurante : ce qui se passe, ce qu'elle peut faire, ce qu'elle n'a pas besoin de faire.",
+          "reponseModele": "Bonjour Madame Diallo, le problème ne vient pas de chez vous : le site de réservation est indisponible pour le moment, sans doute en maintenance. Réessayez dans une trentaine de minutes. Inutile de redémarrer votre box ou de recharger la page en boucle.",
+          "explicationCorrection": "Une bonne réponse explique que le problème vient du site, pas de chez elle ; propose d'attendre et de réessayer plus tard ; dit qu'il est inutile de redémarrer la box ou d'appuyer sur F5 en boucle.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-6",
+      "titre": "Enquête 4 : le mail qui revient",
+      "blocs": [
+        {
+          "type": "tableau",
+          "legende": "Le dossier de l'enquête 4",
+          "entetes": [
+            "Élément",
+            "Ce que l'on sait"
+          ],
+          "lignes": [
+            [
+              "Utilisateur",
+              "M. Garnier (fictif), avec Outlook au bureau."
+            ],
+            [
+              "Message reçu",
+              "« Remise non effectuée » avec le code 550 5.1.1"
+            ],
+            [
+              "Adresse utilisée",
+              "jean.dupont@exempel.fr"
+            ],
+            [
+              "Adresse sur la carte de visite de Jean Dupont",
+              "jean.dupont@exemple.fr"
+            ],
+            [
+              "Ce qu'il a fait",
+              "Il a renvoyé le même message trois fois."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mission : cherchez le code « 550 5.1.1 » sur une source officielle, par exemple la documentation de Microsoft."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e18",
+          "type": "qcm_unique",
+          "question": "D'après la documentation de Microsoft, que veut dire le code 5.1.1 ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "La boîte aux lettres du destinataire est pleine."
+            },
+            {
+              "id": "b",
+              "texte": "L'adresse du destinataire est introuvable : elle n'existe pas, ou elle est mal écrite."
+            },
+            {
+              "id": "c",
+              "texte": "Le message est un virus."
+            },
+            {
+              "id": "d",
+              "texte": "Le message est trop gros."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "5.1.1 veut dire « mauvaise adresse de boîte aux lettres de destination ». Le serveur ne trouve aucune boîte à cette adresse. C'est comme une lettre renvoyée avec « n'habite pas à l'adresse indiquée ».",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s2-e19",
+          "type": "texte_libre",
+          "mode": "comparaison",
+          "question": "Enquête 4 : comparez l'adresse utilisée et l'adresse de la carte de visite. Quel mot est mal écrit dans l'adresse utilisée ? Écrivez seulement ce mot, tel qu'il est écrit par erreur.",
+          "reponsesAcceptees": [
+            "exempel",
+            "exempel.fr"
+          ],
+          "fautesAcceptees": 0,
+          "reponseModele": "exempel",
+          "explicationCorrection": "« exempel » au lieu de « exemple » : deux lettres inversées. Un seul caractère faux, et l'adresse n'existe plus. D'où le premier geste : relire l'adresse lettre par lettre.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s2-e20",
+          "type": "qcm_multiple",
+          "question": "Que conseillez-vous à M. Garnier ? Cochez les bonnes actions.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Corriger l'adresse, puis renvoyer le message."
+            },
+            {
+              "id": "b",
+              "texte": "Supprimer l'ancienne adresse fausse de la liste de saisie automatique d'Outlook, pour ne pas la reproposer."
+            },
+            {
+              "id": "c",
+              "texte": "Renvoyer le même message une quatrième fois."
+            },
+            {
+              "id": "d",
+              "texte": "Appeler Jean Dupont pour vérifier son adresse, en cas de doute."
+            },
+            {
+              "id": "e",
+              "texte": "Changer d'ordinateur."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "d"
+          ],
+          "explicationCorrection": "Renvoyer le même message produit le même échec : la documentation de Microsoft le dit. On corrige la cause (l'adresse) et on nettoie la saisie automatique, qui reproposerait l'adresse fausse.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s2-e21",
+          "type": "qcm_unique",
+          "question": "Pourquoi le code exact (550 5.1.1) aide-t-il plus que le texte « Remise non effectuée » ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Il ne sert à rien."
+            },
+            {
+              "id": "b",
+              "texte": "« Remise non effectuée » existe pour beaucoup de causes ; le code dit laquelle."
+            },
+            {
+              "id": "c",
+              "texte": "Parce qu'il est plus court."
+            },
+            {
+              "id": "d",
+              "texte": "Parce qu'il est en anglais."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Comme pour les codes HTTP : le texte est général, le code est précis. 5.1.1 (adresse introuvable) ne se règle pas comme une boîte pleine ou un message bloqué.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-7",
+      "titre": "Enquête 5 : la clé USB et le mauvais conseil",
+      "blocs": [
+        {
+          "type": "tableau",
+          "legende": "Le dossier de l'enquête 5",
+          "entetes": [
+            "Élément",
+            "Ce que l'on sait"
+          ],
+          "lignes": [
+            [
+              "Utilisateur",
+              "Kévin (fictif), stagiaire."
+            ],
+            [
+              "Message",
+              "« Vous devez formater le disque dans le lecteur E: avant de pouvoir l'utiliser. Voulez-vous le formater ? »"
+            ],
+            [
+              "Contenu de la clé",
+              "Son rapport de stage, sans autre copie."
+            ],
+            [
+              "Réponse la plus votée sur un forum",
+              "« Cliquez sur Formater, ça règle le problème à tous les coups. »"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mission : cherchez ce que fait un formatage, et ce qu'il faut faire quand une clé contient des fichiers importants."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Le piège de cette enquête",
+          "texte": "La réponse du forum « règle le problème »… en effaçant le problème et les fichiers avec. Une solution n'est bonne que si elle respecte ce qui compte pour l'utilisateur."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e22",
+          "type": "qcm_unique",
+          "question": "Enquête 5. Que fait un formatage de la clé USB ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Il répare les fichiers abîmés."
+            },
+            {
+              "id": "b",
+              "texte": "Il prépare la clé comme neuve : les fichiers qu'elle contient deviennent inaccessibles, en pratique effacés."
+            },
+            {
+              "id": "c",
+              "texte": "Il fait une copie de sauvegarde."
+            },
+            {
+              "id": "d",
+              "texte": "Il accélère la clé."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Formater, c'est repeindre un mur : il est propre, mais les dessins ont disparu. Pour une clé qui contient le seul exemplaire d'un rapport, c'est la pire option, au moins en premier.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s2-e23",
+          "type": "qcm_multiple",
+          "question": "Que conseillez-vous à Kévin, dans l'ordre du plus simple au plus risqué ? Cochez les bonnes actions.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Cliquer sur « Annuler » : ne pas formater."
+            },
+            {
+              "id": "b",
+              "texte": "Essayer la clé sur un autre port, puis sur un autre ordinateur."
+            },
+            {
+              "id": "c",
+              "texte": "Demander l'aide du service informatique avant toute manipulation sur la clé."
+            },
+            {
+              "id": "d",
+              "texte": "Formater tout de suite, comme le dit le forum."
+            },
+            {
+              "id": "e",
+              "texte": "Installer le premier logiciel de récupération trouvé sur un site inconnu."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explicationCorrection": "On protège d'abord les données : ne pas formater. On teste ensuite le plus simple (autre port, autre ordinateur). Pour la suite, on demande à quelqu'un de compétent, plutôt qu'un logiciel d'un site inconnu (séance 1).",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s2-e24",
+          "type": "qcm_unique",
+          "question": "La réponse du forum a beaucoup de votes. Pourquoi était-elle quand même mauvaise pour Kévin ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Parce que les votes sont faux."
+            },
+            {
+              "id": "b",
+              "texte": "Parce qu'elle règle le message d'erreur sans tenir compte de ce qui compte : les fichiers de Kévin."
+            },
+            {
+              "id": "c",
+              "texte": "Parce qu'elle est trop courte."
+            },
+            {
+              "id": "d",
+              "texte": "Elle était bonne."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Pour quelqu'un dont la clé est vide, formater peut suffire. Pour Kévin, c'est une catastrophe. Une solution se juge selon la situation de l'utilisateur, pas selon les votes.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s2-e25",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Quelle leçon tirez-vous de l'enquête 5 pour vos futurs dépannages ? Une ou deux phrases.",
+          "reponseModele": "Avant d'appliquer une solution, je me demande ce qu'elle peut effacer. Je protège d'abord les données de l'utilisateur, même si un forum dit que ça marche à tous les coups.",
+          "explicationCorrection": "L'idée importante : avant d'appliquer une solution, on se demande ce qu'elle peut détruire, et on protège d'abord les données de l'utilisateur.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-8",
+      "titre": "Ma fiche de résolution complète",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez **une** des 5 enquêtes. Écrivez sa fiche de résolution complète, pour qu'un collègue puisse la suivre sans vous."
+        },
+        {
+          "type": "tableau",
+          "legende": "Le modèle de fiche (séance 1)",
+          "entetes": [
+            "Rubrique",
+            "Ce qu'on écrit"
+          ],
+          "lignes": [
+            [
+              "Titre",
+              "Le problème en quelques mots, avec le message exact."
+            ],
+            [
+              "Symptôme",
+              "Ce que voit l'utilisateur, où, depuis quand."
+            ],
+            [
+              "Cause",
+              "Ce que vous avez trouvé, et comment (délimiter)."
+            ],
+            [
+              "Solution",
+              "Les étapes, dans l'ordre, une action par ligne, du plus simple au plus risqué."
+            ],
+            [
+              "Source",
+              "Le site utilisé, avec sa date si possible."
+            ],
+            [
+              "Testé sur",
+              "La version (Windows, navigateur…) et la date."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Une fiche utile",
+          "texte": "Ajoutez une ligne « À ne pas faire » : le contournement dangereux ou le mauvais conseil que vous avez rencontré."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Relisez la consigne et le dossier de l'enquête. Essayez seul quelques minutes. Ensuite, écrivez au formateur sur Discord, avec le numéro de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e26",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Écrivez votre fiche de résolution complète pour l'enquête de votre choix, avec les 6 rubriques et une ligne « À ne pas faire ».",
+          "reponseModele": "Titre : « Votre connexion n'est pas privée » (NET::ERR_CERT_DATE_INVALID) sur presque tous les sites. Symptôme : depuis ce matin, Chrome refuse les sites avec cadenas. Cause : l'horloge de l'ordinateur est au 1er janvier 2021 après un changement de pile. Solution : 1. vérifier la date et l'heure ; 2. activer le réglage automatique de l'heure ; 3. recharger la page. Source : pages d'aide sur l'erreur, consultées le 14/12/2026. Testé sur : Windows 11, Chrome. À ne pas faire : cliquer sur « Continuer vers le site ».",
+          "explicationCorrection": "Une bonne fiche a les 6 rubriques, le message exact, des étapes dans l'ordre, une source nommée et une ligne « À ne pas faire ». Elle doit servir à un collègue qui n'était pas là.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 60
+        },
+        {
+          "id": "s2-e27",
+          "type": "qcm_unique",
+          "question": "Relisez votre fiche. Un collègue qui ne connaît pas le problème pourrait-il la suivre seul ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Oui : chaque étape est une action claire, dans l'ordre, avec le message exact."
+            },
+            {
+              "id": "b",
+              "texte": "Pas encore : il manque des étapes ou des précisions. Je la complète dans mes notes."
+            },
+            {
+              "id": "c",
+              "texte": "Je ne sais pas : je la fais relire à quelqu'un."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Le vrai test d'une fiche : quelqu'un d'autre la suit sans vous poser de question. Si vous avez répondu b ou c, c'est une bonne réflexion : notez ce qui manque, et parlez-en au point Discord de fin de journée.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-9",
+      "titre": "Pour aller plus loin (au choix) : votre propre enquête",
+      "auChoix": true,
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cette étape est au choix. Faites-la si vous avez fini les autres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pensez à un message d'erreur que vous avez déjà rencontré, sur votre ordinateur, votre téléphone ou un site. Menez l'enquête avec les 5 temps."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Pas de donnée personnelle",
+          "texte": "N'écrivez ni nom, ni adresse, ni mot de passe, ni information sur votre santé. Seulement le message d'erreur et le matériel concerné."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e28",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Quel message d'erreur avez-vous choisi ? Recopiez-le, et dites sur quel appareil ou quel logiciel il apparaissait.",
+          "reponseModele": "« Impossible de se connecter à ce réseau » sur un ordinateur portable Windows 11, en Wi-Fi.",
+          "explicationCorrection": "Ce qui compte : le message exact, et le logiciel ou l'appareil. C'est le temps « Relever ».",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s2-e29",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Menez l'enquête : quelle recherche avez-vous tapée, quelle source avez-vous trouvée, et quelle est la cause la plus probable ?",
+          "reponseModele": "J'ai cherché \"Impossible de se connecter à ce réseau\" Windows 11. Sur le support de Microsoft, la première piste est d'oublier le réseau puis de s'y reconnecter. La cause probable est un mot de passe Wi-Fi changé.",
+          "explicationCorrection": "Une bonne réponse donne la recherche exacte, une source nommée et une cause, avec prudence s'il y a un doute.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 50
+        }
+      ]
+    },
+    {
+      "id": "s2-etape-10",
+      "titre": "Bilan et preuve de travail",
+      "blocs": [
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "À retenir : la méthode en 5 temps",
+          "elements": [
+            "Relever le message exact.",
+            "Délimiter : qui, où, depuis quand, partout ou un seul endroit.",
+            "Chercher avec le message exact, le logiciel et la version, d'abord sur une source fiable.",
+            "Tester du plus simple au plus risqué, un changement à la fois, en protégeant les données.",
+            "Noter la solution dans une fiche de résolution."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce matin, vous avez décrit votre réflexe face à un message d'erreur. Répondez à nouveau, puis comparez."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Avant le rendez-vous Discord de fin de journée",
+          "elements": [
+            "Ouvrez « Plan de la séance », en bas de la page. Vérifiez qu'aucun exercice n'est marqué « (à faire) ».",
+            "Cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S.",
+            "Envoyez le fichier au formateur sur Discord, en message privé."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s2-e30",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Un message d'erreur apparaît sur votre écran. Que faites-vous, dans l'ordre ? Répondez avec vos mots, puis comparez avec votre réponse de ce matin.",
+          "reponseModele": "Je recopie le message exact. Je regarde si le problème est partout ou à un seul endroit. Je cherche le message entre guillemets sur une source fiable. Je teste la solution la plus simple, une seule à la fois, sans risquer les données. Puis j'écris une fiche.",
+          "explicationCorrection": "L'idée importante : les 5 temps (relever, délimiter, chercher, tester un changement à la fois, noter), et la prudence face aux solutions qui détruisent ou contournent une protection.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    }
+  ]
+}

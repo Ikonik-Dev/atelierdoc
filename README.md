@@ -61,7 +61,8 @@ atelierdoc/
 │
 ├── content/
 │   ├── interface.json          Textes des boutons et des messages, liste des séances
-│   └── seance-1.json           Séance 1 : Documentation technique et recherche de solutions
+│   ├── seance-1.json           Séance 1 : Documentation technique et recherche de solutions
+│   └── seance-2.json           Séance 2 : Enquêtes de dépannage (D-015)
 │
 └── assets/
     └── polices/                Polices locales (titres, texte, repères) et leurs licences SIL OFL
@@ -70,6 +71,7 @@ atelierdoc/
 | Séance | Étapes | Exercices | Dont au choix |
 |---|---|---|---|
 | Séance 1 | 12 | 34 | 2 (l'IA et la source) |
+| Séance 2 | 10 | 30 | 2 (votre propre enquête) |
 
 ---
 
@@ -227,6 +229,18 @@ Chaque **étape** :
 Déroulé à l'écran : présentation de la séance → étape 1 (à lire) → exercices de l'étape 1 → étape 2 (à lire) → exercices de l'étape 2 → etc. Chaque exercice a son propre écran. Le repère « Séance 2 › Étape 3 sur 5 › Exercice 4 sur 15 » est toujours visible en haut.
 
 ---
+
+
+### Réponses écrites minimales et « Suivant » après validation (D-015)
+
+Deux champs facultatifs de la séance, repris de l'atelier IA :
+
+- **`reponseMinimale`** : `{ "lettres": 30, "mots": 6 }`. Pour chaque exercice `texte_libre` en mode `modele` de la séance, « Valider ma réponse » reste inactif tant que la réponse a moins de 30 lettres ou de 6 mots (un mot = 2 lettres ou plus), répète le même mot, ou recopie un morceau de la question. Un exercice peut avoir sa propre règle (`"reponseMinimale": { "lettres": 10, "mots": 2 }`) ou aucune (`"reponseMinimale": false`).
+- **`suivantApresValidation`** : `true`. Sur un exercice pas encore validé, « Suivant » devient un bouton inactif avec une phrase d'explication. Il se débloque à la validation.
+
+Textes dans `interface.json` : `exercice.messageReponseTropCourte`, `exercice.messageQuestionRecopiee`, `navigation.suivantBloque`.
+
+Limites : c'est un garde-fou, pas une note (une phrase hors sujet passe) ; le menu et le plan permettent toujours d'aller ailleurs. En place : séance 2.
 
 ## 7. Les blocs « à lire »
 

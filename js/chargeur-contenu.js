@@ -45,6 +45,17 @@ export async function chargerJson(fichier) {
   }
 }
 
+/**
+ * Vérifie un champ "reponseMinimale" (D-015) : absent, ou { "lettres": n, "mots": n }.
+ * Pour un exercice, false est aussi accepté (aucune règle pour cet exercice).
+ */
+function verifierRegleReponse(regle, erreurs, falseAccepte) {
+  if (regle === undefined || (falseAccepte && regle === false)) return;
+  const valide = estObjet(regle)
+    && ['lettres', 'mots'].every((cle) => regle[cle] === undefined || (Number.isInteger(regle[cle]) && regle[cle] >= 0));
+  if (!valide) erreurs.push({ champ: 'reponseMinimale', code: 'regleReponseMinimale' });
+}
+
 /** Vérifie les champs communs à tous les exercices, puis les champs propres à son type. */
 function verifierExercice(exercice, idsUtilises, fichier) {
   const erreurs = [];
@@ -72,6 +83,7 @@ function verifierExercice(exercice, idsUtilises, fichier) {
   }
 
   // Vérifications propres au type (question, options, réponses...)
+  verifierRegleReponse(exercice.reponseMinimale, erreurs, true);
   if (type) erreurs.push(...type.verifierStructure(exercice));
 
   if (id && !idsUtilises.has(id)) idsUtilises.set(id, fichier);
@@ -95,6 +107,11 @@ function verifierSeance(seance, fichier, idsUtilises) {
   verifierTexteObligatoire(seance, 'id', generales);
   verifierTexteObligatoire(seance, 'titre', generales);
   verifierListeDeTextes(seance, 'objectifs', generales, { obligatoire: false });
+  // Réponses écrites minimales et « Suivant » après validation (voir D-015)
+  verifierRegleReponse(seance.reponseMinimale, generales, false);
+  if (seance.suivantApresValidation !== undefined && typeof seance.suivantApresValidation !== 'boolean') {
+    generales.push({ champ: 'suivantApresValidation', code: 'typeBooleen' });
+  }
   if (typeof seance.id === 'string') {
     if (idsUtilises.has(seance.id)) generales.push({ champ: 'id', code: 'idEnDouble', valeur: seance.id });
     else idsUtilises.set(seance.id, fichier);

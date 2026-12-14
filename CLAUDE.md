@@ -6,7 +6,7 @@
 >
 > Si une demande contredit une règle de ce fichier, **le signaler explicitement avant d'implémenter**. Ne jamais trancher en silence (voir section 5).
 
-**Dernière mise à jour** : 2026-11-30 (création de l'atelier, D-014)
+**Dernière mise à jour** : 2026-12-14
 
 ---
 
@@ -627,3 +627,22 @@ Une entrée par évolution majeure : règle ajoutée, modifiée ou supprimée, n
   - `overflow-wrap: anywhere` (D-013) est déjà dans la feuille copiée ; l'atelier IA ne l'a pas encore ;
   - tests NVDA, clavier et zoom 200 % non refaits ; chargement des écrans vérifié en navigateur automatisé.
 - **Sections du CLAUDE.md impactées** : 1.2, 3.1 (notes « Pour ce projet »)
+
+### D-015 — Séance 2 « Enquêtes de dépannage » ; réponses minimales et « Suivant » bloqué
+
+- **Date** : 2026-12-14
+- **Statut** : Acceptée (demandée par le formateur ; contenu à valider par lui, non essayé avec des stagiaires)
+- **Demandée ou validée par** : formateur
+- **Contexte** : journée du lundi 14 décembre 2026, en télétravail (points sur Discord), même groupe que la séance 1. Le formateur choisit des enquêtes de dépannage plutôt qu'une séance d'écriture de documentation. Le 30 novembre, un export montrait des réponses réduites à « . » et des missions non faites ; l'atelier IA a reçu deux garde-fous pour cela (D-025 de ce dépôt-là), et le formateur demande de les reprendre ici.
+- **Décision** :
+  - **signalé au formateur, règle 2.3** : modification du JavaScript (`outils.js`, `moteur-exercices.js`, `app.js`, `chargeur-contenu.js`) pour deux champs de séance, copiés de l'atelier IA : `reponseMinimale` et `suivantApresValidation` ; textes dans `interface.json` ; tout le réglage reste dans les JSON ;
+  - `content/seance-2.json` : 10 étapes, 30 exercices `s2-e01` à `s2-e30`, garde-fous activés (30 lettres, 6 mots) ;
+  - une méthode en 5 temps (relever, délimiter, chercher, tester un changement à la fois, noter), puis 5 enquêtes sur de vrais messages d'erreur : NET::ERR_CERT_DATE_INVALID (horloge remise à zéro), service Spouleur d'impression arrêté, 503 Service Unavailable (page d'état, Retry-After), NDR 550 5.1.1 (adresse mal écrite), « Vous devez formater le disque » (le conseil de forum qui efface les données) ; fiche de résolution complète ; étape au choix : sa propre enquête ;
+  - chaque étape d'enquête commence par un tableau « dossier » ; ce moteur n'a pas de champ `rappel`, donc chaque question rappelle l'essentiel du dossier.
+- **Raison** : faire pratiquer la recherche sur de vrais messages, avec une méthode explicite, et montrer qu'une solution se juge selon la situation (contourner une alerte, formater une clé pleine de données).
+- **Conséquences et limites acceptées** :
+  - **ce moteur ne gère pas `auChoix`** (champ de l'atelier IA, jamais porté ici) : l'étape 9 est dite « au choix » dans son titre et son texte, mais ses 2 exercices apparaissent « (à faire) » dans le plan ; « Suivant » n'y est pas bloqué. Même situation pour l'étape 11 de la séance 1 ;
+  - utilisateurs, adresses et situations fictifs ; messages d'erreur réels, sens vérifié le 2026-12-14 (aide sur NET::ERR_CERT_DATE_INVALID, documentation Microsoft sur 5.1.1, MDN pour 503) ; l'enquête 2 renvoie la relance du service au service informatique (droits d'administrateur) ;
+  - les garde-fous ne jugent pas le fond : une phrase hors sujet passe ; le menu et le plan permettent toujours d'aller ailleurs (aucun blocage sans issue) ;
+  - tests faits en navigateur automatisé (40 écrans à 360 px, réponse « . », déblocage de « Suivant », exercice noté, séance 1 inchangée) ; tests NVDA et clavier à refaire.
+- **Sections du CLAUDE.md impactées** : 2.2 et 2.3 (appliquées ; champs de format ajoutés), 4.1
